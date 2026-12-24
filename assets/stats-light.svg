@@ -20,7 +20,7 @@
   <!-- Left half: 2x2 Telemetry Readout -->
   <g>
     <text x="44" y="46" class="font-mono" font-size="12" fill="#475569">Contributions (12m)</text>
-    <text x="44" y="82" class="font-display" font-size="32" font-weight="700" fill="#17202E">1,022</text>
+    <text x="44" y="82" class="font-display" font-size="32" font-weight="700" fill="#17202E">1,063</text>
 
     <text x="336" y="46" class="font-mono" font-size="12" fill="#475569">Original Public Repos</text>
     <text x="336" y="82" class="font-display" font-size="32" font-weight="700" fill="#17202E">21</text>
@@ -44,37 +44,37 @@
 
     <rect x="640" y="74" width="516" height="12" rx="6" fill="#E2E8F0" />
     <g clip-path="url(#bar-clip-light)">
-      <rect x="640" y="74" width="409" height="12" fill="#3178c6" />
-      <rect x="1049" y="74" width="90" height="12" fill="#f1e05a" />
-      <rect x="1139" y="74" width="9" height="12" fill="#663399" />
-      <rect x="1148" y="74" width="4" height="12" fill="#336790" />
-      <rect x="1152" y="74" width="4" height="12" fill="#94A3B8" />
+      <rect x="640" y="74" width="298" height="12" fill="#3178c6" />
+      <rect x="938" y="74" width="141" height="12" fill="#A97BFF" />
+      <rect x="1079" y="74" width="65" height="12" fill="#f1e05a" />
+      <rect x="1144" y="74" width="6" height="12" fill="#663399" />
+      <rect x="1150" y="74" width="6" height="12" fill="#94A3B8" />
     </g>
 
     <g>
       <circle cx="645" cy="110" r="4.5" fill="#3178c6" />
       <text x="658" y="114" class="font-sans" font-size="13" font-weight="500" fill="#17202E">TypeScript</text>
-      <text x="878" y="114" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">79.3%</text>
+      <text x="878" y="114" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">57.7%</text>
     </g>
     <g>
-      <circle cx="913" cy="110" r="4.5" fill="#f1e05a" />
-      <text x="926" y="114" class="font-sans" font-size="13" font-weight="500" fill="#17202E">JavaScript</text>
-      <text x="1156" y="114" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">17.4%</text>
+      <circle cx="913" cy="110" r="4.5" fill="#A97BFF" />
+      <text x="926" y="114" class="font-sans" font-size="13" font-weight="500" fill="#17202E">Kotlin</text>
+      <text x="1156" y="114" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">27.2%</text>
     </g>
     <g>
-      <circle cx="645" cy="138" r="4.5" fill="#663399" />
-      <text x="658" y="142" class="font-sans" font-size="13" font-weight="500" fill="#17202E">CSS</text>
-      <text x="878" y="142" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">1.6%</text>
+      <circle cx="645" cy="138" r="4.5" fill="#f1e05a" />
+      <text x="658" y="142" class="font-sans" font-size="13" font-weight="500" fill="#17202E">JavaScript</text>
+      <text x="878" y="142" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">12.7%</text>
     </g>
     <g>
-      <circle cx="913" cy="138" r="4.5" fill="#336790" />
-      <text x="926" y="142" class="font-sans" font-size="13" font-weight="500" fill="#17202E">PLpgSQL</text>
-      <text x="1156" y="142" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">0.7%</text>
+      <circle cx="913" cy="138" r="4.5" fill="#663399" />
+      <text x="926" y="142" class="font-sans" font-size="13" font-weight="500" fill="#17202E">CSS</text>
+      <text x="1156" y="142" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">1.2%</text>
     </g>
     <g>
       <circle cx="645" cy="166" r="4.5" fill="#94A3B8" />
       <text x="658" y="170" class="font-sans" font-size="13" font-weight="500" fill="#17202E">Other</text>
-      <text x="878" y="170" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">1.0%</text>
+      <text x="878" y="170" text-anchor="end" class="font-mono" font-size="12.5" fill="#475569">1.2%</text>
     </g>
   </g>
 </svg>
